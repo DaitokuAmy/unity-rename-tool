@@ -1,7 +1,7 @@
 {
     "name": "com.daitokuamy.unityrenametool",
     "displayName": "Unity Rename Tool",
-    "version": "0.9.0",
+    "version": "0.9.1",
     "unity": "2021.3",
     "license" : "MIT",
     "dependencies": { },
